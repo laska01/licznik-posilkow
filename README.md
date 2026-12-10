@@ -1,16 +1,14 @@
-# React + Vite
+# Licznik Posiłków i Kalorii
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Prosta aplikacja webowa stworzona w React służąca do monitorowania zjedzonych posiłków oraz sumowania dziennego bilansu kalorycznego.
 
-Currently, two official plugins are available:
+## Funkcjonalności
+- **Dziennik posiłków:** ręczne dodawanie własnych posiłków wraz z kalorycznością, usuwanie pozycji z listy oraz automatyczne podliczanie sumy kalorii z całego dnia.
+- **Wyszukiwarka produktów (API):** wyszukiwanie rzeczywistych produktów spożywczych, przeliczanie ich kaloryczności na podstawie podanej wagi (w gramach) oraz dodawanie ich jednym kliknięciem do dziennika.
+- **O aplikacji i kalkulator:** podstawowy kalkulator szacowanego dziennego zapotrzebowania kalorycznego na podstawie masy ciała.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Wykorzystane technologie i API
+- **React + Vite** (komponenty funkcyjne, hooki `useState` oraz `useEffect`)
+- **React Router** (`createBrowserRouter`, `NavLink`, `Outlet`)
+- **Open Food Facts API** (`https://pl.openfoodfacts.org/`) – otwarte, publiczne API wykorzystane do pobierania nazw produktów oraz wartości energetycznych (`kcal / 100g`) za pomocą zapytań `GET` (`fetch`).
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
