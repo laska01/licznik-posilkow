@@ -12,3 +12,8 @@ Prosta aplikacja webowa stworzona w React służąca do monitorowania zjedzonych
 - **React Router** (`createBrowserRouter`, `NavLink`, `Outlet`)
 - **Open Food Facts API** (`https://pl.openfoodfacts.org/`) – otwarte, publiczne API wykorzystane do pobierania nazw produktów oraz wartości energetycznych (`kcal / 100g`) za pomocą zapytań `GET` (`fetch`).
 
+## Instalacja i uruchomienie
+1. Sklonuj repozytorium: `https://github.com/laska01/licznik-posilkow.git`
+2. Wejdź do folderu projektu: `cd licznik-posilkow`
+3. Zainstaluj zależności: `npm install`
+4. Uruchom aplikację: `npm run dev`
